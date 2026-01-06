@@ -1,0 +1,5 @@
+{
+  "name": "ZenPomodoro",
+  "description": "A beautiful, local-first Pomodoro timer with statistics and workflow management.",
+  "requestFramePermissions": []
+}
